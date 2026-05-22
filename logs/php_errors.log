@@ -1,0 +1,44 @@
+[09-Apr-2026 09:00:22 UTC] DB_CONN_FATAL: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[09-Apr-2026 09:02:37 UTC] DB_CONN_FATAL: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[09-Apr-2026 09:02:49 UTC] DB_CONN_FATAL: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[09-Apr-2026 09:13:05 UTC] PHP Warning:  mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in C:\Users\PC\Documents\Git Repos\V3\sds-project\includes\mailer.php on line 62
+[09-Apr-2026 09:13:05 UTC] OTP_EMAIL_DISPATCH_FAILED for user_id: 3, email: bbk05723@gmail.com
+[09-Apr-2026 09:17:02 UTC] PHP Warning:  mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in C:\Users\PC\Documents\Git Repos\V3\sds-project\includes\mailer.php on line 62
+[09-Apr-2026 09:17:02 UTC] OTP_EMAIL_DISPATCH_FAILED for user_id: 7, email: messayphilipos14@gmail.com
+[09-Apr-2026 09:27:06 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sds_db.download_logs' doesn't exist in C:\Users\PC\Documents\Git Repos\V3\sds-project\admin\index.php:19
+Stack trace:
+#0 C:\Users\PC\Documents\Git Repos\V3\sds-project\admin\index.php(19): PDO->query('\r\n    SELECT r....')
+#1 {main}
+  thrown in C:\Users\PC\Documents\Git Repos\V3\sds-project\admin\index.php on line 19
+[09-Apr-2026 09:27:43 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sds_db.download_logs' doesn't exist in C:\Users\PC\Documents\Git Repos\V3\sds-project\admin\index.php:19
+Stack trace:
+#0 C:\Users\PC\Documents\Git Repos\V3\sds-project\admin\index.php(19): PDO->query('\r\n    SELECT r....')
+#1 {main}
+  thrown in C:\Users\PC\Documents\Git Repos\V3\sds-project\admin\index.php on line 19
+[09-Apr-2026 09:33:05 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sds_db.download_logs' doesn't exist in C:\Users\PC\Documents\Git Repos\V3\sds-project\admin\index.php:19
+Stack trace:
+#0 C:\Users\PC\Documents\Git Repos\V3\sds-project\admin\index.php(19): PDO->query('\r\n    SELECT r....')
+#1 {main}
+  thrown in C:\Users\PC\Documents\Git Repos\V3\sds-project\admin\index.php on line 19
+[09-Apr-2026 09:33:22 UTC] PHP Warning:  mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in C:\Users\PC\Documents\Git Repos\V3\sds-project\includes\mailer.php on line 62
+[09-Apr-2026 09:33:22 UTC] OTP_EMAIL_DISPATCH_FAILED for user_id: 8, email: theylivewesldsfeeppp@gmail.com
+[09-Apr-2026 09:39:22 UTC] INDEX_ERROR: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sds_db.download_logs' doesn't exist
+[09-Apr-2026 09:39:22 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in C:\Users\PC\Documents\Git Repos\V3\sds-project\index.php:172
+Stack trace:
+#0 {main}
+  thrown in C:\Users\PC\Documents\Git Repos\V3\sds-project\index.php on line 172
+[09-Apr-2026 09:59:52 UTC] INDEX_ERROR: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sds_db.download_logs' doesn't exist
+[09-Apr-2026 09:59:52 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in C:\Users\PC\Documents\Git Repos\V3\sds-project\index.php:172
+Stack trace:
+#0 {main}
+  thrown in C:\Users\PC\Documents\Git Repos\V3\sds-project\index.php on line 172
+[09-Apr-2026 10:00:40 UTC] INDEX_ERROR: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sds_db.download_logs' doesn't exist
+[09-Apr-2026 10:00:40 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in C:\Users\PC\Documents\Git Repos\V3\sds-project\index.php:172
+Stack trace:
+#0 {main}
+  thrown in C:\Users\PC\Documents\Git Repos\V3\sds-project\index.php on line 172
+[09-Apr-2026 10:01:34 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sds_db.download_logs' doesn't exist in C:\Users\PC\Documents\Git Repos\V3\sds-project\admin\index.php:19
+Stack trace:
+#0 C:\Users\PC\Documents\Git Repos\V3\sds-project\admin\index.php(19): PDO->query('\r\n    SELECT r....')
+#1 {main}
+  thrown in C:\Users\PC\Documents\Git Repos\V3\sds-project\admin\index.php on line 19
